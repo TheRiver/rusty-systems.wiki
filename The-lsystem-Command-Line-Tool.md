@@ -19,5 +19,4 @@ lsystem derive abop.plant --output out.svg
 ```
 
 
-[format-doc]: https://docs.rs/rusty-systems/latest/rusty_systems/system/interpretation/abop/parser/index.html
-
+[format-doc]: https://docs.rs/rusty-systems/latest/rusty_systems/interpretation/abop/parser/index.html
